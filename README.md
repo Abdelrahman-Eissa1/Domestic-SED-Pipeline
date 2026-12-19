@@ -29,17 +29,17 @@ Established a temporal labeling pipeline using **Label Studio** where human anno
 
 ### Phase 3: Data Quality Audit & Feature Engineering (Completed)
 *   **Reliability:** Quantified annotator consensus using **Jaccard Similarity (IoU)**, achieving 71.0% mean agreement.
-*   **Label Engineering:** Implemented a **Mean-Thresholding engine** to derive binary ground-truth targets.
+*   **Label Derivation:** Averaged the annotators' labels per segment and thresholded them to get binary ground-truth targets.
 
 ### Phase 4: Multi-label Classification (Completed)
 Implemented segment-level multi-label architectures.
 *   **Benchmarking:** Compared **Random Forest (RF)** vs. **Multi-Layer Perceptron (MLP)**.
 *   **Optimization:** Achieved a peak Macro $F_1$ of **0.3620** (RF).
 
-### Phase 5: Production Deployment & Challenge (Completed)
+### Phase 5: Sound Event Detection & Final Challenge (Completed)
 Transitioned to full **Sound Event Detection (SED)** and optimized for 960-dimensional feature spaces.
-*   **Regularization:** Implemented a "Smart Limit" RF strategy to prevent overfitting.
-*   **Temporal Refinement:** Developed a **Median Filtering** engine to resolve prediction flickering.
+*   **Regularization:** Limited the Random Forest's depth and features ("Smart Limit") to prevent overfitting.
+*   **Temporal Refinement:** Applied **median filtering** over time to reduce flickering predictions.
 *   **Final Result:** Achieved a final optimized Macro $F_1$ of **0.4668**, a ~50% improvement over the baseline.
 
 ---
@@ -47,7 +47,7 @@ Transitioned to full **Sound Event Detection (SED)** and optimized for 960-dimen
 ## 🛠️ Tech Stack
 *   **Language:** Python 3.11+
 *   **Data Science:** NumPy, Pandas, Scikit-learn, Joblib
-*   **Audio Processing:** Librosa, Scipy (Signal)
+*   **Signal Processing:** SciPy (median filter); the course provided pre-extracted audio features
 *   **Visualization:** Matplotlib, Seaborn
 
 ---

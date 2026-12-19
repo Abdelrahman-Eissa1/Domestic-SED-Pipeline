@@ -1,7 +1,7 @@
-# Phase 05: Production Deployment & Challenge
+# Phase 05: Sound Event Detection & Final Challenge
 
 ## 📌 Module Overview
-The final phase of the project marks the transition from segment-level classification to full **Sound Event Detection (SED)**. The primary objective was to build a system capable of predicting the precise **onset and offset timestamps** for 15 domestic sound classes in continuous audio recordings. This module documents the high-dimensional optimization of an ensemble architecture and the implementation of a temporal refinement engine to ensure production-grade stability.
+The final phase of the project marks the transition from segment-level classification to full **Sound Event Detection (SED)**. The primary objective was to build a system capable of predicting the precise **onset and offset timestamps** for 15 domestic sound classes in continuous audio recordings. This module documents tuning a Random Forest on the high-dimensional features and adding median filtering over time to make the predictions more stable.
 
 ## 🛠️ Technical Implementations
 
