@@ -38,7 +38,7 @@ Implemented segment-level multi-label architectures.
 
 ### Phase 5: Sound Event Detection & Final Challenge (Completed)
 Transitioned to full **Sound Event Detection (SED)** and optimized for 960-dimensional feature spaces.
-*   **Regularization:** Limited the Random Forest's depth and features ("Smart Limit") to prevent overfitting.
+*   **Regularization:** Constrained the Random Forest (at least 10 samples per leaf, √features per split) to prevent overfitting.
 *   **Temporal Refinement:** Applied **median filtering** over time to reduce flickering predictions.
 *   **Final Result:** Achieved a final optimized Macro $F_1$ of **0.4668**, a ~50% improvement over the baseline.
 
