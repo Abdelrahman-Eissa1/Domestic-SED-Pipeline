@@ -1,7 +1,7 @@
 # 🔊 Domestic Sound Event Detection (SED) Pipeline
 **An End-to-End System for Smart Home Acoustic Monitoring**
 
-This repository documents a Sound Event Detection (SED) system built in the **Machine Learning and Pattern Classification (MLPC)** course at **JKU Linz** (2026). The course framed the work as a project for a scenario client, "Kepler Intelligent Audio Labs (KIAL)". The project identifies 15 distinct domestic sound classes to enable context-aware automation, home safety, and resource awareness.
+This repository documents a Sound Event Detection (SED) system built as a two-student team project in the **Machine Learning and Pattern Classification (MLPC)** course at **JKU Linz** (2026). The course framed the work as a project for a scenario client, "Kepler Intelligent Audio Labs (KIAL)". The project identifies 15 distinct domestic sound classes to enable context-aware automation, home safety, and resource awareness.
 
 ---
 

@@ -1,7 +1,7 @@
 # Phase 03: Data Quality Audit & Label Engineering
 
 ## 📌 Module Overview
-This module establishes the critical **Quality Assurance (QA)** and **Label Engineering** pipeline for the Sound Event Detection (SED) system. By auditing the multi-annotator crowdsourced labels and binarizing them over time, I turned the annotators' judgements into a ground truth for machine learning.
+This module establishes the critical **Quality Assurance (QA)** and **Label Engineering** pipeline for the Sound Event Detection (SED) system. By auditing the multi-annotator crowdsourced labels and binarizing them over time, we turned the annotators' judgements into a ground truth for machine learning.
 
 ## 🛠️ Technical Implementations
 
@@ -21,7 +21,7 @@ To ensure data provenance, I cross-referenced human annotations against original
 *   **Impact:** This confirms that the initial data collection phase was highly accurate, providing a reliable foundation for supervised learning.
 
 ### 3. Label Engineering Pipeline (Binarization)
-I wrote a module to collapse multi-annotator overlap data into objective binary targets ($0$ or $1$). 
+We wrote a module to collapse multi-annotator overlap data into objective binary targets ($0$ or $1$). 
 *   **Logic:** Calculated mean consensus per 1-second segment and applied a **Majority-Rule Threshold (0.5)**.
 *   **Audit Case Study (Recording 000001.npz):** Visualizing the pipeline results identified two critical "Binarization Artifacts":
     *   **Fragmentation:** Continuous typing was split into three fragments where consensus briefly dipped below 0.5.
